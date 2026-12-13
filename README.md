@@ -17,6 +17,10 @@ I help businesses get found on Google and turn that traffic into leads. I work a
 
 Google Search Console, Google Analytics 4, PageSpeed Insights, Astro, HTML/CSS, Vercel
 
+## Featured project
+
+- [gaurkripadigital-site](https://github.com/nitinpatil-digital/gaurkripadigital-site): source of the Gaur Kripa Digital website. Astro, schema markup, hreflang for USA, UK and India, XML sitemap, IndexNow, answer-first content for AI search.
+
 ## Work and projects
 
 - **Gaur Kripa Digital:** my digital marketing and web agency. Website: [gaurkripadigital.com](https://gaurkripadigital.com)
@@ -25,6 +29,7 @@ Google Search Console, Google Analytics 4, PageSpeed Insights, Astro, HTML/CSS, 
 ## Get in touch
 
 - Website: [gaurkripadigital.com](https://gaurkripadigital.com)
+- Instagram: [@gaurkripadigital](https://www.instagram.com/gaurkripadigital/)
 - Email: nitin@gaurkripadigital.com
 
 <!-- keywords: SEO specialist, technical SEO, local SEO, link building, Meta Ads, digital marketing, Gujarat, India -->
